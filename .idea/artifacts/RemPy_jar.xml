@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="RemPy:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/RemPy_jar</output-path>
+    <root id="archive" name="RemPy.jar">
+      <element id="module-output" name="RemPy" />
+    </root>
+  </artifact>
+</component>
