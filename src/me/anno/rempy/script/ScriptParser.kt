@@ -8,6 +8,10 @@ class ScriptParser(text: String) {
 
     companion object {
         private val LOGGER = LogManager.getLogger(ScriptParser::class)
+
+        fun tokenize(expr: String): List<String> =
+            Regex("\"[^\"]*\"|==|!=|[()*/,+-]|\\w+")
+                .findAll(expr).map { it.value }.toList()
     }
 
     private val lines = text

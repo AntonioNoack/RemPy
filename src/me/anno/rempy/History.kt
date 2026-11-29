@@ -6,8 +6,8 @@ import kotlin.math.min
 
 class History {
 
-    val sizeLimit = 500
     val states = ArrayList<SaveState>()
+    var sizeLimit = 500
     var index = -1
 
     fun isEmpty() = index <= 0

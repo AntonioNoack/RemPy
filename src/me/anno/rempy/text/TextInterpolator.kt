@@ -1,8 +1,8 @@
 package me.anno.rempy.text
 
+import me.anno.rempy.script.ScriptParser.Companion.tokenize
 import me.anno.rempy.script.expr.ExprEvaluator
 import me.anno.rempy.script.expr.ExprParser
-import me.anno.rempy.script.tokenize
 
 class TextInterpolator(private val eval: ExprEvaluator) {
     private val regex = Regex("\\[(.+?)]")
