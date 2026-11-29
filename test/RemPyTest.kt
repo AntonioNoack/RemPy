@@ -5,7 +5,7 @@ import me.anno.engine.Events.addEvent
 import me.anno.engine.WindowRenderFlags.showFPS
 import me.anno.io.files.Reference.getReference
 import me.anno.rempy.script.ScriptParser
-import me.anno.rempy.vm.RenPyRuntime
+import me.anno.rempy.vm.RemPyRuntime
 import me.anno.ui.debug.PureTestEngine.Companion.testPureUI
 import org.apache.logging.log4j.LogManager
 
@@ -27,7 +27,7 @@ fun main() {
 
     LOGGER.info("Source length: ${source.length}")
 
-    val runtime = RenPyRuntime(ScriptParser(source).parse())
+    val runtime = RemPyRuntime(ScriptParser(source).parse())
     LOGGER.info("Command Length: ${runtime.script.commands.size}")
 
     // todo load/save system
@@ -37,5 +37,5 @@ fun main() {
     runtime.vars.set("name", "Antonio")
 
     addEvent(1000) { showFPS = false }
-    testPureUI("RenPy", RemPyPanel(runtime, imageMap, style))
+    testPureUI("RemPy", RemPyPanel(runtime, imageMap, style))
 }

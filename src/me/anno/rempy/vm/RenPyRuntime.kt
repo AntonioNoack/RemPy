@@ -6,7 +6,7 @@ import me.anno.rempy.script.Script
 import me.anno.rempy.script.expr.ExprEvaluator
 import me.anno.rempy.text.TextInterpolator
 
-class RenPyRuntime(val script: Script) {
+class RemPyRuntime(val script: Script) {
 
     var index = 0
 
@@ -95,7 +95,6 @@ class RenPyRuntime(val script: Script) {
                 // todo stop previous music
                 // todo start playing music
             }
-            else -> throw NotImplementedError(command.toString())
         }
     }
 

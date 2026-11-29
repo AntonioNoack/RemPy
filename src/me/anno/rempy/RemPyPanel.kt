@@ -14,7 +14,7 @@ import me.anno.io.files.FileReference
 import me.anno.io.files.InvalidRef
 import me.anno.rempy.animation.Image
 import me.anno.rempy.script.Command
-import me.anno.rempy.vm.RenPyRuntime
+import me.anno.rempy.vm.RemPyRuntime
 import me.anno.ui.Panel
 import me.anno.ui.Style
 import me.anno.ui.base.components.AxisAlignment
@@ -26,7 +26,7 @@ import org.apache.logging.log4j.LogManager
 import kotlin.math.abs
 
 class RemPyPanel(
-    val runtime: RenPyRuntime,
+    val runtime: RemPyRuntime,
     val imageMap: Map<String, FileReference>,
     style: Style
 ) : Panel(style) {
